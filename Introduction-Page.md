@@ -18,4 +18,6 @@ vinayak kletech
 ![nikola tesla](https://www.biography.com/.image/c_fill%2Ccs_srgb%2Cfl_progressive%2Ch_400%2Cq_auto:good%2Cw_620/MTY2Njc5MTIyNzY2OTk2NTM1/nikola_tesla_napoleon-sarony-public-domain-via-wikimedia-commons.jpg)
 
 
+![Itachi Uchiha](https://github.com/F-Division-2021-2021-Odd/Repo-07/blob/main/download.jpg?raw=true)
+
 
