@@ -11,4 +11,4 @@ anyone who knows the need statement plz type it over here
 |3|What should be the weight of the machine?|Less than 2kg|Constraint|
 |4|What should be the size of the machine?|Dimensions:15cm x 15cm x 15cm|Constraint|
 |5|How long should the machine run? |Time:3 hours|Constraint|
-|6|What should the machine cost to build? |The machine should be built within RS3000 |Constraint|
+|6|What should the machine cost to build? |The machine should be built within Rs 3000 |Constraint|
