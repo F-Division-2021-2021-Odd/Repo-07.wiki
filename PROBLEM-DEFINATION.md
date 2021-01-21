@@ -25,7 +25,8 @@ anyone who knows the need statement plz type it
 |4|Material to be used|the material should be lightweight, durable, and must be non-toxic|
 
 ### 1.3 Client's Objectives
-                                TABLE 3: Objectives
+***  
+                              TABLE 3: Objectives
 
 |Sl N.o|Objectives|
 |------|----------|
