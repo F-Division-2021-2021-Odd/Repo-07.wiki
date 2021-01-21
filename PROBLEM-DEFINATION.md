@@ -4,4 +4,11 @@ anyone who knows the need statement plz type it over here
 
 ### QUESTION AND ANSWERS
 
-|Sl N.o| |Questions| |ANSWER |Objective/Function/Constraint|
+|Sl N.o|Questions|ANSWER|Objective/Function/Constraint|
+|------|---------|------|-----------------------------|
+|1|Should the machine be automatic or manual?|The machine should be semi-automatic|objective|
+|2|Should the machine be fixed or portable|The machine has to be portable|Objective|
+|3|What should be the weight of the machine|Less than 2kg|Constraint|
+|4|What should be the size of the machine|Dimensions:15cm x 15cm x 15cm|Constraint|
+|5|How long should the machine run |Time:3 hours|Constraint|
+|6|
