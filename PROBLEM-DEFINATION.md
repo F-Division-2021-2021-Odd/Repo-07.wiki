@@ -10,5 +10,5 @@ anyone who knows the need statement plz type it over here
 |2|Should the machine be fixed or portable?|The machine has to be portable|Objective|
 |3|What should be the weight of the machine?|Less than 2kg|Constraint|
 |4|What should be the size of the machine?|Dimensions:15cm x 15cm x 15cm|Constraint|
-|5|How long should the machine run |Time:3 hours|Constraint|
-|6|What is the budget |The machine should be built within RS3000 |Constraint|
+|5|How long should the machine run? |Time:3 hours|Constraint|
+|6|What should the machine cost to build? |The machine should be built within RS3000 |Constraint|
