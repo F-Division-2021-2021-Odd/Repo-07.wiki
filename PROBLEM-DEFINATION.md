@@ -2,7 +2,7 @@
 ## NEED STATEMENT
 anyone who knows the need statement plz type it over here
 
-### QUESTION AND ANSWERS
+### 1.1 QUESTION AND ANSWERS
 
 |Sl N.o|Questions|ANSWER|Objective/Function/Constraint|
 |------|---------|------|-----------------------------|
@@ -12,3 +12,13 @@ anyone who knows the need statement plz type it over here
 |4|What should be the size of the machine?|Dimensions:15cm x 15cm x 15cm|Constraint|
 |5|How long should the machine run? |Time:3 hours|Constraint|
 |6|What should the machine cost to build? |The machine should be built within Rs 3000 |Constraint|
+
+### 1.2 BASIC SURVEY AND REQUIREMETS
+
+
+|Sl N.o|Observations from surveys|Requirements|
+|------|-------------------------|------------|
+|1|Weight of the machine|Should be easy to transport|
+|2|Cost|The machine should be made with a minimum budget|
+|3|Operation time|the machine should work for three hours continuously|
+|4|Material to be used|the material should be lightweight, durable, and must be non toxic|
