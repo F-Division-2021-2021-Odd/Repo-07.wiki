@@ -1,7 +1,6 @@
 # GEL ROCKER
 ## NEED STATEMENT
-anyone who knows the need statement plz type it over here
-
+anyone who knows the need statement plz type it 
 ### 1.1 QUESTION AND ANSWERS
 
 |Sl N.o|Questions|ANSWER|Objective/Function/Constraint|
