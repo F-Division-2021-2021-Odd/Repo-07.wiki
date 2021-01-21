@@ -21,4 +21,6 @@ anyone who knows the need statement plz type it over here
 |1|Weight of the machine|Should be easy to transport|
 |2|Cost|The machine should be made with a minimum budget|
 |3|Operation time|the machine should work for three hours continuously|
-|4|Material to be used|the material should be lightweight, durable, and must be non toxic|
+|4|Material to be used|the material should be lightweight, durable, and must be non-toxic|
+
+### 1.3 Client's Objectives
