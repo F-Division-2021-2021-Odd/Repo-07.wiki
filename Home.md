@@ -1,3 +1,1 @@
-**welcome to engineering exploration**
-
-
+**WELCOME TO TEAM 7 WIKI**
