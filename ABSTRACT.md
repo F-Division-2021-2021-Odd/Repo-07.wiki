@@ -11,5 +11,6 @@ SOLUTIONS
 1. Load capacity and operating temperature are important factors that should be taken into consideration
 2. Precaution should always be taken before touching any part of the instrument and therefore, the equipment can be labelled with the warning "Danger Electrical Hazard" 
 3. It is necessary to ensure that all switches and indicators are in proper working conditions and power codes and leads are un damaged and properly insulated.
+
 FUTURE SCOPE OF THE MODEL
 Since the branch bio technology is growing and emerging with new innovations to meet the needs of the individuals in a daily basis, the equipments like gel rocker will have high impact on various laboratory demands
