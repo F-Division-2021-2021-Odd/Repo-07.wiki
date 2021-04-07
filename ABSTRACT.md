@@ -13,4 +13,5 @@ SOLUTIONS
 3. It is necessary to ensure that all switches and indicators are in proper working conditions and power codes and leads are un damaged and properly insulated.
 
 FUTURE SCOPE OF THE MODEL
+
 Since the branch bio technology is growing and emerging with new innovations to meet the needs of the individuals in a daily basis, the equipments like gel rocker will have high impact on various laboratory demands
